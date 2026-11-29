@@ -5,7 +5,7 @@ The working group addresses the challenges of protecting children when AI agents
 AICOP will examine how age-related protections and guardian permissions can follow a child across agent delegation chains, how restrictions can be applied before an action takes effect, and how changes or withdrawals of permission can be communicated to downstream services. It will identify the evidence required to establish current authorization, the roles of devices, agents, operators and services in enforcing safeguards, and the minimum information necessary to protect children's privacy.
 
 ## Charter
-📄 [Web](https://fg-tida-wg7.github.io/WG7-COP-charter/) · 📑 [PDF](https://fg-tida-wg7.github.io/WG7-COP-charter/wg-charter.pdf) *(publication pending)*  
+📄 [Web](https://fg-tida-wg7.github.io/WG7-COP-charter/) · 📑 [PDF](https://fg-tida-wg7.github.io/WG7-COP-charter/wg-charter.pdf) 
 Source: [`WG7-COP-charter`](https://github.com/fg-tida-wg7/WG7-COP-charter) · [Draft charter](https://github.com/fg-tida-wg7/WG7-COP-charter/blob/main/src/doc/index.rst)
 
 ## Specifications
